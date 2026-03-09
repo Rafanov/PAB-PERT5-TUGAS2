@@ -163,6 +163,9 @@ Project ini dibuat untuk mempelajari:
 
 <img width="619" height="878" alt="image" src="https://github.com/user-attachments/assets/5a4c2d7a-f91c-4089-a89f-7e44fc6b85b5" />
 
+<img width="628" height="878" alt="image" src="https://github.com/user-attachments/assets/20cdb6df-c22a-40b1-aff5-15d265a7b2b6" />
+
+
 ---
 
 # Author
