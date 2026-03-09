@@ -1,3 +1,6 @@
+![Flutter](https://img.shields.io/badge/Flutter-Framework-blue)
+![License](https://img.shields.io/badge/License-MIT-green)
+
 # PAB Pertemuan 5 - Registration App
 
 Aplikasi registrasi event sederhana menggunakan Flutter dan Provider.
